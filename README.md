@@ -63,7 +63,7 @@ Full projects live in their own repositories (see below).
 
 ## 📝 About the notes
 
-Notes are written in my own words while studying, so they may be rough. Notes marked with `publish: true` in their frontmatter are polished and published automatically as write-ups on my portfolio.
+Notes are written in my own words while studying, so they may be rough. The most useful ones are turned into polished write-ups on my portfolio.
 
 ```yaml
 ---
@@ -73,9 +73,3 @@ tags: [azure, az-900]
 publish: false
 ---
 ```
-
-## 🖥️ Homelab
-
-- **Hypervisor:** _Proxmox / VirtualBox_
-- **VMs:** _2× Ubuntu Server_
-- **Used for:** Linux practice, Docker, k3s, Ansible, monitoring
