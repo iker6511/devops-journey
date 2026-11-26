@@ -1,75 +1,66 @@
 # DevOps Journey
 
-Public learning log of my path from sysadmin to DevOps engineer (Dec 2026 → Dec 2027).
+Registro público de mi camino de sysadmin a ingeniero DevOps (dic 2026 → dic 2027).
 
-I'm Iker, a PHP developer and sysadmin with 3 years of production experience (Linux servers, WordPress, Dolibarr, backups, scripting). This repo collects my notes and hands-on labs while I learn cloud, containers, CI/CD, IaC and Kubernetes.
+Soy Iker, desarrollador PHP y sysadmin con 3 años de experiencia en producción (servidores Linux, WordPress, Dolibarr, backups, scripting). En este repo recojo mis apuntes y prácticas mientras aprendo cloud, contenedores, CI/CD, infraestructura como código y Kubernetes.
 
 🌐 Portfolio: [iker6511.github.io/Iker-Portfolio](https://iker6511.github.io/Iker-Portfolio/) · 💼 LinkedIn: [ikerreyesnavarro](https://www.linkedin.com/in/ikerreyesnavarro/)
 
 ---
 
-## 📍 Currently working on
+## 📍 Ahora mismo
 
-> **December 2026:** Azure Fundamentals (AZ-900) + homelab setup
+> **Diciembre 2026:** Azure Fundamentals (AZ-900)
 
-_Update this line every month._
+_Actualizar esta línea cada mes._
 
-## 🗺️ Roadmap
+## 🗺️ Hoja de ruta
 
-| Month | Topic | Status |
+| Mes | Tema | Estado |
 | --- | --- | --- |
-| Dec 2026 | Azure Fundamentals (AZ-900), homelab, Git | 🟡 In progress |
-| Jan 2027 | Linux, networking, Bash and Python scripting | ⚪ |
-| Feb 2027 | Docker and Docker Compose | ⚪ |
-| Mar 2027 | CI/CD with GitHub Actions and Azure DevOps | ⚪ |
-| Apr–May 2027 | Terraform on Azure | ⚪ |
+| Dic 2026 | Azure Fundamentals (AZ-900) y Git | 🟡 En curso |
+| Ene 2027 | Linux, redes, scripting con Bash y Python | ⚪ |
+| Feb 2027 | Docker y Docker Compose | ⚪ |
+| Mar 2027 | CI/CD con GitHub Actions y Azure DevOps | ⚪ |
+| Abr–May 2027 | Terraform en Azure | ⚪ |
 | Jun–Jul 2027 | Kubernetes (k3s, AKS, Helm) | ⚪ |
-| Aug 2027 | Ansible and observability (Prometheus, Grafana, Loki) | ⚪ |
-| Sep 2027 | GitOps (ArgoCD) and DevSecOps | ⚪ |
-| Oct 2027 | AZ-104 or CKA | ⚪ |
-| Nov–Dec 2027 | Final end-to-end project | ⚪ |
+| Ago 2027 | Ansible y observabilidad (Prometheus, Grafana, Loki) | ⚪ |
+| Sep 2027 | GitOps (ArgoCD) y DevSecOps | ⚪ |
+| Oct 2027 | AZ-104 o CKA | ⚪ |
+| Nov–Dic 2027 | Proyecto final completo | ⚪ |
 
-⚪ Not started · 🟡 In progress · ✅ Done
+⚪ Pendiente · 🟡 En curso · ✅ Hecho
 
-## 🎓 Certifications
+## 🎓 Certificaciones
 
-| Certification | Target date | Status |
+| Certificación | Fecha objetivo | Estado |
 | --- | --- | --- |
-| Microsoft Azure Fundamentals (AZ-900) | Dec 2026 | 🟡 |
+| Microsoft Azure Fundamentals (AZ-900) | Dic 2026 | 🟡 |
 | HashiCorp Terraform Associate (004) | May 2027 | ⚪ |
-| Azure Administrator (AZ-104) or CKA | Oct 2027 | ⚪ |
+| Azure Administrator (AZ-104) o CKA | Oct 2027 | ⚪ |
 
-## 📂 Repository structure
+## 📂 Estructura del repo
 
 ```
 devops-journey/
-├── notes/   # Study notes, one file per topic
-└── labs/    # Small hands-on exercises, each with its own README
+├── notas/      # Apuntes de estudio, un archivo por tema
+└── practicas/  # Ejercicios prácticos pequeños, cada uno con su README
 ```
 
-Full projects live in their own repositories (see below).
+Los proyectos completos tienen su propio repositorio (ver abajo).
 
-## 🧪 Labs
+## 🧪 Prácticas
 
-| Lab | What it does | Tech |
+| Práctica | Qué hace | Tecnologías |
 | --- | --- | --- |
-| _coming soon_ | | |
+| _próximamente_ | | |
 
-## 🚀 Projects
+## 🚀 Proyectos
 
-| Project | Description |
+| Proyecto | Descripción |
 | --- | --- |
-| _coming soon_ | |
+| _próximamente_ | |
 
-## 📝 About the notes
+## 📝 Sobre los apuntes
 
-Notes are written in my own words while studying, so they may be rough. The most useful ones are turned into polished write-ups on my portfolio.
-
-```yaml
----
-title: "Azure core architectural components"
-date: 2026-12-08
-tags: [azure, az-900]
-publish: false
----
-```
+Los apuntes están escritos con mis palabras mientras estudio, así que pueden estar sin pulir. Los más útiles los convierto en write-ups en mi [portfolio](https://iker6511.github.io/Iker-Portfolio/).
